@@ -1,13 +1,13 @@
 ## Hi, I'm William 👋
 
 Business Analytics & Information Technology student at **Rutgers Business School** (Class of 2029).
-I build data systems that decide when evidence is strong enough to act on, and I'm most interested in startups, venture capital and markets.
+I build data systems that decide when evidence is strong enough to act on, and I'm most interested in fintech, risk and strategy.
 
 ### What I'm building
 
-**[Futures Research Platform](https://github.com/wgerhardstein/futures-research-platform)**: a research program for deciding when a backtest can be trusted.
-Tested **8,179** strategy configurations across **39M** one-minute bars and rejected **91.8%** as indistinguishable from noise. Nine run live.
-Clone it, run the tests and check the results yourself.
+**[Quantitative Trading & Risk Research](https://github.com/wgerhardstein/futures-research-platform)**: a research program for deciding when a backtest can be trusted.
+Tested **8,179** strategy configurations across **39M** one-minute bars and concluded that rule-based intraday strategies had no reliable edge after costs.
+Now modeling [funded trading programs as barrier options](https://github.com/wgerhardstein/futures-research-platform/blob/main/research/RISK_STRUCTURE.md) to see how fees, drawdown limits and payout rules change the odds.
 
 **Titan Lacrosse Development**: co-founded an athletic training business with 7 coaches and 40+ athletes.
 When cold outreach stopped working, we moved to social media and reached **1.2M views in 30 days** from a 1,000-follower account.
